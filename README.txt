@@ -1,12 +1,7 @@
-UPDATED E-PAPER VIEWER DEMO
-This version follows the uploaded reference layout:
-- Centered newspaper logo/header
-- Guest login at top right
-- Black Home bar
-- Left page thumbnails
-- Main Edition / date / page header
-- Large newspaper reader
-- Bottom controls: First, Prev, page number, Next, Last, Zoom, Crop, Archive
-- Footer with Important Links, Latest Edition and Social Pages
-
-Replace the demo paper-sheet with the actual uploaded PDF/image viewer in production.
+ARYADVI News Portal + E-Paper
+1. Upload all files to your GitHub Pages repository root.
+2. Keep epaper.pdf in the same root folder.
+3. If you have a new newspaper PDF, replace epaper.pdf and commit.
+4. The E-Paper viewer shows PDF pages and thumbnails.
+5. News Cut lets you drag-select one news area and download/share it as PNG.
+6. PDF.js is loaded from cdnjs, so the live site needs internet access.
