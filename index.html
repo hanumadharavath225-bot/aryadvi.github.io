@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>మన వార్త — E-Paper</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="brand">
+    <div class="paper-logo">🗞️</div>
+    <div><div class="brand-name">మన వార్త</div><div class="tag">నిజం కోసం.. ప్రజల కోసం..</div></div>
+  </div>
+  <div class="login">Hi, Guest<br><button>◉ LOGIN</button></div>
+</header>
+
+<nav class="blacknav"><a href="index.html">Home</a></nav>
+
+<section class="viewer-wrap">
+  <div class="viewer">
+    <aside class="thumbs" id="thumbs"></aside>
+
+    <div class="reader">
+      <div class="editionbar">▣ Main Edition / <span id="date">23/08/2026</span> / Page: <b id="pageNo">1</b></div>
+
+      <div class="page-stage">
+        <div class="paper-sheet" id="paperSheet">
+          <div class="masthead">మన వార్త</div>
+          <div class="paper-date">సమగ్ర తెలుగు దినపత్రిక</div>
+          <div class="adbox">ADVERTISEMENT</div>
+          <div class="grid">
+            <div class="story blue"><h2>తెలంగాణలో ముఖ్యమైన వార్తలు</h2><p>ప్రధాన వార్తల సంక్షిప్త సమాచారం ఇక్కడ కనిపిస్తుంది. అసలు PDF పేజీని upload చేసినప్పుడు ఇదే స్థానంలో పూర్తి పేజీ కనిపిస్తుంది.</p></div>
+            <div class="story purple"><h2>దేశంలో కీలక పరిణామాలు</h2><p>తాజా జాతీయ వార్తలు, రాజకీయ పరిణామాలు మరియు ముఖ్య సమాచారం.</p></div>
+            <div class="story green"><h1>సంస్థ ప్రారంభం</h1><p>ప్రజలకు ఉపయోగపడే కార్యక్రమాలపై ప్రత్యేక కథనం.</p></div>
+            <div class="story photo"><div>📷</div><h2>ప్రధాన ఫోటో వార్త</h2></div>
+            <div class="story yellow"><h1>మన ప్రాంతం</h1><p>జిల్లా, మండల స్థాయి తాజా వార్తలు.</p></div>
+            <div class="story red"><h2>ముఖ్య ప్రకటన</h2><p>తాజా అప్డేట్లు ఇక్కడ కనిపిస్తాయి.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <button onclick="firstPage()">« First</button>
+        <button onclick="prevPage()">‹ Prev</button>
+        <span id="currentBadge">1</span>
+        <button onclick="nextPage()">Next ›</button>
+        <button onclick="lastPage()">Last »</button>
+        <span class="spacer"></span>
+        <button onclick="zoomIn()">Zoom +</button>
+        <button onclick="zoomOut()">Zoom −</button>
+        <button onclick="cropDemo()">Crop</button>
+        <button onclick="archiveDemo()">Archive</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div><div class="mini-logo">🗞️ మన వార్త</div><p>Read the latest news of Manavartha</p></div>
+    <div><h3>Important Links</h3><p>› Privacy Policy</p><p>› Disclaimer</p><p>› Terms And Conditions</p></div>
+    <div><h3>Latest Edition</h3><p class="yellowtxt">▦ 23 Aug 2026</p><p class="yellowtxt">▦ 22 Aug 2026</p><p class="yellowtxt">▦ 21 Aug 2026</p></div>
+    <div><h3>• Social Pages</h3><p class="social">●　▶</p></div>
+  </div>
+  <div class="copyright">© 2026 | Powered By: YOUR WEBSITE</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
